@@ -4,6 +4,12 @@ AI Story Buddy is a production-quality single-screen mobile application built wi
 
 ---
 
+🎥 Demo Video
+
+Watch the complete application walkthrough:
+
+🔗 Demo Video: https://drive.google.com/file/d/1nhRTG_VYTc8WjePkAmWbxekmqO7CgefF/view?usp=sharing
+
 ## 1. Project Overview
 The application follows a delightful children's theme containing pastel gradients, rounded button cards, micro-animations, and a custom-drawn interactive robot buddy named **Pip**.
 - **The Story**: "Once upon a time, a clever little robot named Pip lost his shiny blue gear in the Whispering Woods..."
